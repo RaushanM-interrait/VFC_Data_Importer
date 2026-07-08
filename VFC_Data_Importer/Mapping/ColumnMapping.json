@@ -1,0 +1,220 @@
+{
+    "mappings": [
+        {
+            "excelColumnName": "",
+            "excelColumnIndex": 1,
+            "modelPropertyName": "VBELN",
+            "Startpos": "0",
+            "EndPos": "",
+            "dataType": "char",
+            "isMandatory": true,
+            "hardcodedValue": "1",
+            "notes": ""
+        },
+        {
+            "excelColumnName": "SLS_ORG_CD",
+            "modelPropertyName": "VKORG",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "PLNT_NBR",
+            "modelPropertyName": "WERKS",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "CUST_NBR",
+            "modelPropertyName": "KUNNR",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "SLS_ORDR_TYP_CD",
+            "modelPropertyName": "AUART",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "HDR_CUST_RQSTD_DLVRY_DTE", //Date
+            "modelPropertyName": "ERDAT",
+            "Startpos": "",
+            "EndPos": "",
+            "dataType": "date",
+            "isMandatory": true,
+            "hardcodedValue": "",
+            "notes": "Hardcoded field"
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "ERZET",
+            "Startpos": "",
+            "EndPos": "",
+            "dataType": "date",
+            "isMandatory": false,
+            "hardcodedValue": "30-DEC-99"
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "POSNR",
+            "dataType": "number",
+            "isMandatory": true,
+            "hardcodedValue": 1,
+            "notes": "Upto 6 Digits"
+        },
+        {
+            "excelColumnName": "MTRL_NBR",
+            "modelPropertyName": "MATNR",
+            "dataType": "char",
+            "Startpos": 1,
+            "EndPos": 11,
+            "isMandatory": true,
+            "notes": "Left 11 characters = MATNR",
+            "hardcodedValue": ""
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "VBTYP",
+            "dataType": "char",
+            "isMandatory": false,
+            "hardcodedValue": "C",
+            "notes": "Only one character"
+        },
+        {
+            "excelColumnName": "ORDR_RSN_CD",
+            "modelPropertyName": "AUGRU",
+            "dataType": "char",
+            "isMandatory": true,
+            "hardcodedValue": ""
+        },
+        {
+            "excelColumnName": "DISTRBN_CHNL_CD",
+            "modelPropertyName": "VTWEG",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "HDR_CUST_RQSTD_DLVRY_DTE", //Date
+            "modelPropertyName": "GUEEN",
+            "dataType": "date",
+            "isMandatory": false
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "PSTYV",
+            "dataType": "char",
+            "isMandatory": true,
+            "hardcodedValue": "ZTAN",
+            "notes": "Only 4 characters"
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "SPART",
+            "dataType": "char",
+            "isMandatory": true,
+            "hardcodedValue": "23",
+            "notes": "Only 2 characters"
+        },
+        {
+            "excelColumnName": "SLS_ORG_CD",
+            "modelPropertyName": "GSBER",
+            "dataType": "char",
+            "isMandatory": false,
+            "hardcodedValue": "",
+            "notes": "Only 4 characters"
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "ETENR",
+            "dataType": "number",
+            "isMandatory": false,
+            "hardcodedValue": 1,
+            "notes": "Upto 4 Digits"
+        } //tested
+        ,
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "ETTYP",
+            "dataType": "char",
+            "isMandatory": false,
+            "hardcodedValue": "ZP",
+            "notes": "Only 2 characters"
+        },
+        {
+            "excelColumnName": "HDR_CUST_RQSTD_DLVRY_DTE",
+            "modelPropertyName": "EDATU", //Date
+            "dataType": "date",
+            "isMandatory": false
+        },
+        {
+            "excelColumnName": "BLNF_BLNG_QY",
+            "modelPropertyName": "BMENG",
+            "dataType": "number",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "MTRL_DIM_1_GRD_VAL",
+            "modelPropertyName": "J_3ASIZE",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "CNTRCT_ORDR_SCHED_LN_REJN_RSN_CD",
+            "modelPropertyName": "J_3AABGRU",
+            "dataType": "char",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "J_3ANETP",
+            "dataType": "number",
+            "isMandatory": true,
+            "hardcodedValue": 1,
+            "notes": "Minimum 2 Digits and Max 11 Digits"
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "J_3ANETW",
+            "dataType": "number",
+            "isMandatory": true,
+            "hardcodedValue": 1,
+            "notes": "Minimum 2 Digits and Max 15 Digits"
+
+        },
+        {
+            "excelColumnName": "HDR_CUST_RQSTD_DLVRY_DTE",
+            "modelPropertyName": "ZZ_J_3ACADA",
+            "dataType": "date",
+            "isMandatory": false
+        },
+        {
+            "excelColumnName": "ITM_CUST_RQSTD_DLVRY_DTE", //Date
+            "modelPropertyName": "J_3ARQDA",
+            "dataType": "date",
+            "isMandatory": true
+        },
+        {
+            "excelColumnName": "CNTRCT_ORDR_SCHED_LN_REJN_RSN_CD",
+            "modelPropertyName": "ABGRU",
+            "dataType": "char",
+            "isMandatory": true,
+            "hardcodedValue": ""
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "SUBMI",
+            "dataType": "char",
+            "isMandatory": true,
+            "hardcodedValue": "Z",
+            "notes": "Upto 10 characters"
+        },
+        {
+            "excelColumnName": "",
+            "modelPropertyName": "PO_TYPE",
+            "dataType": "char",
+            "isMandatory": false,
+            "hardcodedValue": "ZPTR",
+            "notes": "Upto 4 characters"
+        }
+    ]
+}
